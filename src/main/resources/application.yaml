@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: termintasy
+  datasource:
+    url: ${DATABASE_CONNECTION}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        multiTenancy: SCHEMA
+        multi_tenant_connection_provider: true
+    hibernate:
+      ddl-auto: update
